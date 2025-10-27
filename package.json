@@ -1,0 +1,11 @@
+{
+  "name": "chatapp",
+  "version": "1.0.0",
+  "description": "This project is a **Real-Time Chat Application** built using **React**, **Node.js**, **Express**, **Socket.io**. It allows users to chat instantly with one another over the internet without the need for mobile numbers, just using a unique room ID and IP-based connection.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC"
+}
